@@ -8,9 +8,10 @@
 
 * **模型编译成功，但是一训练就报错，提示OSError: Unable to open file，No such file or directory**
 
-    请检查是不是 ms.LoadModel() 中指定的加载保存好的模型文件名路径不存在，当这个文件不存在时会触发错误。还需要注意一下python在windows系统和linux系统上文件路径字符串在表示上的区别
+    请检查是不是 ms.LoadModel() 中指定的加载保存好的模型文件名路径不存在，当这个文件不存在时会触发错误。还需要注意一下python在windows系统和linux系统上文件路径字符串在表示上的区别，是用` '/' `还是` '\\' `等，以及，linux系统对文件路径区分大小写，也就是说A11_183.WAV和A11_183.wav是不一样的，但是在Windows系统下，这两个却是指向一样的文件，所以，应该避免同一个字母不同大小写的文件名。
 
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/12)
+    [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/15)
 
 * **一运行就提示cannot import module xxx / ModuleNotFoundError: No module named xxx**
 
