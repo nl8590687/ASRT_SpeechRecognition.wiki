@@ -8,3 +8,4 @@ Welcome to the ASRT_SpeechRecognition wiki!
 * [如何运行](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/run)
 * [模型评估](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/evaluate)
 * [常见问题](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/issues)
+* [贡献者列表](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/contributors)
