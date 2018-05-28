@@ -31,6 +31,18 @@
 
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/13)
 
+* **训练刚开始或者一批次刚结束时突然出错，提示UnicodeEncodeError: 'ascii' codec can't encode characters in position 2-3: ordinal not in range(128)**
+
+    一般来说是这类代码引起的：
+
+    ` print('[*\u63d0\u793a] \u521b\u5efa\u6a21\u578b\u6210\u529f\uff0c\u6a21\u578b\u7f16\u8bd1\u6210\u529f') `
+
+    我们可以看到程序出现了乱码，这是因为机器默认不支持UTF-8编码的字符集而是使用了ascii之类其他编码导致的，实际代码应该类似于这样：
+
+    ` print('[*提示] 创建模型成功，模型编译成功') `
+
+    解决方案：将中文换成英文，或者让系统支持UTF-8编码的字符集。
+
 * **程序一运行就提示“xxx程序已停止工作”或者“非法指令(核心已转储)”**
 
     这应该是tensorflow和CPU的锅，tf默认编译的是通用指令集，在大部分计算机上都可以正常运行，但是唯独当前的CPU连这种通用指令集都不支持，所以解决办法就是自己手动编译一个tensorflow吧。或者也可以直接使用GPU版的tensorflow试试，前提是要有Nvidia的GPU。
