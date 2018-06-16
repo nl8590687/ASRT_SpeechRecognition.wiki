@@ -11,7 +11,7 @@ CNN + LSTM/GRU + CTC
 
 * **关于下载已经训练好的模型的问题**
 
-可以在Github本仓库下release里面的预发布的v0.1版软件的压缩包`ASRT_v0.1.zip`里获得完整源程序，这个版本使用的是speech_model_22模型。
+可以在Github本仓库下release里面的发布的软件的压缩包`ASRT_vXX.XX.zip`里获得完整源程序，包含已经训练好的模型。
 
 ## Language Model 语言模型
 基于概率图的马尔可夫模型
