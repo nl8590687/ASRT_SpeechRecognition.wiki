@@ -25,3 +25,12 @@ ST-CMDS-20170001_1-OS.tar.gz
 ```shell
 $ cp -rf datalist/* dataset/
 ```
+
+# Data Format 数据格式
+语音数据文件
+
+wav格式 diff文件头 采样频率16 kHz, 采样位数16 bits, 256 samples, 2 bytes 长度 (是不是raw格式都可以，只要能够正确读取内容即可)
+
+标签数据文件
+
+参照`datalist/`目录下文件
