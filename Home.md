@@ -4,7 +4,10 @@ Welcome to the ASRT_SpeechRecognition wiki!
 
 ## 目录
 * [介绍](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/intro)
-* [数据集](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/dataset)
+* [数据集和数据格式](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/dataset) 
+
+    主要说明了使用的是哪种数据集来训练的，以及语音数据的文件格式和对应标签的格式要求
+
 * [如何运行](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/run)
 * [模型评估](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/evaluate)
 * [常见问题](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/issues)
