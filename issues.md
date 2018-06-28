@@ -1,5 +1,5 @@
 # 常见问题
-## 运行报错（报扩训练和测试时）
+## 运行报错（包括训练和测试时）
 * **模型编译成功，但是一训练就报错，提示InvalidArgumentError**
 
     首先请检查数据的输入格式，尤其是使用有自己生成的数据文件时，一切格式以仓库中 ` datalist/ ` 目录下的文件格式和根目录下的 ` dict.txt ` 文件的格式为准。
@@ -48,6 +48,12 @@
 * **程序一运行就提示“xxx程序已停止工作”或者“非法指令(核心已转储)”**
 
     这应该是tensorflow和CPU的锅，tf默认编译的是通用指令集，在大部分计算机上都可以正常运行，但是唯独当前的CPU连这种通用指令集都不支持，所以解决办法就是自己手动编译一个tensorflow吧。或者也可以直接使用GPU版的tensorflow试试，前提是要有Nvidia的GPU。
+
+* **程序运行时报错，提示有“theano.xxx.xxx”**
+
+    这应该是您的Keras后端使用的是Theano的原因，请使用TensorFlow作为Keras的后端来运行。本项目需要使用TensorFlow作为Keras的后端backend，而不是Theano，请安装TensorFlow并将Keras切换到TF后端，程序即可正常运行。
+
+    [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/17)
 
 ## 其他
 * **语音模型直接识别出来的是汉语拼音，能不能转为汉字**
