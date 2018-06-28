@@ -63,3 +63,19 @@
 * **自己电脑比较渣，在哪里可以下载作者已经训练好的模型**
 
     本项目已经预发布了若干个版本的完整软件，可以在Github本仓库下release里面的发布的软件的压缩包`ASRT_vxx.xx.zip`里获得完整源程序，包含有已经训练好的模型，每个版本具体使用到的模型都有说明，发布的版本基本上有着不错的语音识别字准确率。
+
+* **如何使用多GPU进行模型的训练**
+
+    在本项目的general_function中包含一个muti_gpu模块，这个模块可以实现多GPU并行计算，可以加速计算和扩展显存空间。
+    调用方式：
+    ``` 
+    from general_function.muti_gpu import *
+    ...
+    NUM_GPU = 2
+    ...
+    model.build((self.AUDIO_LENGTH, self.AUDIO_FEATURE_LENGTH, 1))
+    model = ParallelModel(model, NUM_GPU)
+    ...
+    model.compile(loss={'ctc': lambda y_true, y_pred: y_pred}, optimizer = ada_d)
+    ```
+    [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/18)
