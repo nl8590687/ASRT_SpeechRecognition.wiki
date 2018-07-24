@@ -79,3 +79,7 @@
     model.compile(loss={'ctc': lambda y_true, y_pred: y_pred}, optimizer = ada_d)
     ```
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/18)
+
+* **训练模型一段时间后，由于内存不足，训练程序被kill**
+
+    这个是作者（我）的锅，程序可能存在一定的内存泄露的情况，目前暂时无法定位导致内存泄露的代码位置，在小内存的情况下可能会出现，目前解决方案是增大内存容量即可。跑深度学习的机器一般来说内存配置都是足够大的(我见过的最大的机器有200+GB内存,RAM)，这点问题一般不会有什么影响。
