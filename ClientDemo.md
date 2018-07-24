@@ -1,0 +1,8 @@
+# Client Software 客户端软件
+
+本语音识别系统作为服务器端程序，需要一个客户端来进行调用，以供演示和使用
+
+目前有：
+
+Windows 10 UWP平台 客户端：[代码仓库](https://github.com/nl8590687/ASRT_SpeechRecognition)
+
