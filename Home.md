@@ -12,3 +12,4 @@ Welcome to the ASRT_SpeechRecognition wiki!
 * [模型评估](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/evaluate)
 * [常见问题](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/issues)
 * [贡献者列表](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/contributors)
+* [可演示用的客户端软件](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/ClientDemo)
