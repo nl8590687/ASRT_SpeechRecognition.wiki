@@ -6,5 +6,7 @@
 
 二维码：
 
-![支付宝二维码](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/asstesAlipay_QRCODE.png "这是支付宝的二维码")
-
+| 支付宝收款码   |微信收款码    |
+| --------   | -----   |
+| <img src="https://raw.githubusercontent.com/wiki/nl8590687/ASRT_SpeechRecognition/assets/Alipay_QRCODE.png" width = "300" height = "300" alt="支付宝收款二维码" />        | <img src="https://raw.githubusercontent.com/wiki/nl8590687/ASRT_SpeechRecognition/assets/Wechat_QRCODE.png" width = "300" height = "300" alt="微信收款二维码" />
+ 
