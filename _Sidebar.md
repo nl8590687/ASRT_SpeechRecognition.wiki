@@ -9,3 +9,4 @@
 * [常见问题](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/issues)
 * [贡献者列表](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/contributors)
 * [可演示用的客户端软件](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/ClientDemo)
+* [打赏作者](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/donate)
