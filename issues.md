@@ -1,5 +1,9 @@
 # 常见问题
 ## 运行报错（包括训练和测试时）
+* **开始训练模型时，出现大量输出，最终提示：ResourceExhaustedError (see above for traceback): OOM when allocating tensor with shape[64]之类**
+
+    这个是计算机的运行存储资源不足导致的，OOM即为Out of Memory，意为存储空间不足，通常在使用GPU训练模型时，只有2GB等小显存的情况下出现，在CPU训练的情况下内存不足会出现计算机系统卡死的情况。解决方案是，增加显存容量，使用显存较大的GPU，或者多GPU并行计算。本项目推荐显存大小为每个单GPU在8GB-12GB或以上。
+
 * **模型编译成功，但是一训练就报错，提示InvalidArgumentError**
 
     首先请检查数据的输入格式，尤其是使用有自己生成的数据文件时，一切格式以仓库中 ` datalist/ ` 目录下的文件格式和根目录下的 ` dict.txt ` 文件的格式为准。
