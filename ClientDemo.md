@@ -6,3 +6,5 @@
 
 Windows 10 UWP平台 客户端：[代码仓库](https://github.com/nl8590687/ASRT_SpeechRecognition)
 
+Windows 桌面应用 客户端：[代码仓库](https://github.com/nl8590687/ASRT_SpeechClient_WPF) 需要.NET Framework 4.6.1及以上
+
