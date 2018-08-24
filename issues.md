@@ -1,6 +1,7 @@
 # 常见问题
 ## 环境安装
 * **为了加速计算，如何安装GPU版TensorFlow包**
+
     TensorFlow支持使用GPU来加速计算，需要安装Cuda驱动和cudnn计算API，详细过程请看这篇文章：
 
     [Linux系统下安装TensorFlow的GPU版本](https://blog.ailemon.me/2017/06/06/install-tensorflow-gpu-on-ubuntu-linux/)
