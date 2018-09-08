@@ -2,6 +2,8 @@
 Welcome to the ASRT_SpeechRecognition wiki!
 欢迎来到自动语音识别工具Wiki页面！
 
+ASRT的原理请查看本文：[ASRT：一个中文语音识别系统](https://blog.ailemon.me/2018/08/29/asrt-a-chinese-speech-recognition-system/)
+
 ## 目录
 * [介绍](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/intro)
 * [数据集和数据格式](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/dataset) 
