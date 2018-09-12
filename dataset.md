@@ -17,6 +17,8 @@ ST-CMDS-20170001_1-OS.tar.gz
 
 特别鸣谢！感谢前辈们的公开语音数据集
 
+.
+
 注：在datalist/目录下的文件为整理好的数据集的列表和标签
 
 通过git克隆仓库以后，需要将datalist目录下的文件全部拷贝到dataset目录下，也就是将其跟数据集放在一起。
@@ -25,6 +27,17 @@ ST-CMDS-20170001_1-OS.tar.gz
 ```shell
 $ cp -rf datalist/* dataset/
 ```
+
+关于数据集文件的路径树，可以直接参考datalist目录下的*.lst和*.txt文件中的内容进行排放
+
+下载后的文件解压，目录对应如下：
+```
+dataset/data_thchs30/train/*.wav
+dataset/data_thchs30/dev/*.wav
+dataset/data_thchs30/test/*.wav
+dataset/ST-CMDS-20170001_1-OS/*.wav
+```
+对于thchs30数据集来说，直接按照解压后目录中的`train/` `dev/`和`test/`目录放置就可以，对于ST-CMDS数据集来说，解压后的目录直接放置在dataset/下即可，数据集的划分都由wav列表文件来决定。
 
 # Data Format 数据格式
 语音数据文件
