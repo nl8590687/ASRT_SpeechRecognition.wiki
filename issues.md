@@ -104,3 +104,13 @@
     model.compile(loss={'ctc': lambda y_true, y_pred: y_pred}, optimizer = ada_d)
     ```
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/18)
+
+* **我的录音音质不是ASRT所采用的标准音质，如何将其进行转换？**
+
+    可以使用ffmpeg来实现，ffmpeg可以重采样，在音视频领域都可以使用它来进行操作。另外，sox也可以。
+    
+    样例：
+    ```
+    ffmpeg -i input.wav -ac 1 -ar 16000 output.wav
+    ```
+    感谢网友们提供的帮助。
