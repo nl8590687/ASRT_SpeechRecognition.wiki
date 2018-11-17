@@ -11,11 +11,13 @@
 * **训练模型用工作站的建议配置**
 
     最低：4x CPU, 1x GPU (NVIDIA), RAM 16GB, Graph Memory 8GB
+
     建议：4x CPU, 1x GPU (NVIDIA), RAM 32GB, Graph Memory 12GB 以上
 
 * **服务端API服务器部署的建议配置**
 
     最低：1x CPU (Intel), 1 GB RAM
+
     建议：2x CPU (Intel), 4 GB RAM 以上
 
 ## 运行报错（包括训练和测试时）
