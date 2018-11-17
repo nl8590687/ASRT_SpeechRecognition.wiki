@@ -1,5 +1,5 @@
 # 常见问题
-## 环境安装
+## 环境安装和配置
 * **为了加速计算，如何安装GPU版TensorFlow包**
 
     TensorFlow支持使用GPU来加速计算，需要安装Cuda驱动和cudnn计算API，详细过程请看这篇文章：
@@ -7,6 +7,16 @@
     [Linux系统下安装TensorFlow的GPU版本](https://blog.ailemon.me/2017/06/06/install-tensorflow-gpu-on-ubuntu-linux/)
 
     [在多平台上安装TensorFlow的方法](https://blog.ailemon.me/2017/05/21/install-tensorflow-on-muti-platform/)
+
+* **训练模型用工作站的建议配置**
+
+    最低：4x CPU, 1x GPU (NVIDIA), RAM 16GB, Graph Memory 8GB
+    建议：4x CPU, 1x GPU (NVIDIA), RAM 32GB, Graph Memory 12GB 以上
+
+* **服务端API服务器部署的建议配置**
+
+    最低：1x CPU (Intel), 1 GB RAM
+    建议：2x CPU (Intel), 4 GB RAM 以上
 
 ## 运行报错（包括训练和测试时）
 * **开始训练模型时，出现大量输出，最终提示：ResourceExhaustedError (see above for traceback): OOM when allocating tensor with shape[64]之类**
