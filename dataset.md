@@ -1,21 +1,39 @@
 # Datasets 数据集
-* 清华大学THCHS30中文语音数据集
+* **清华大学THCHS30中文语音数据集**
 
-data_thchs30.tgz 
-<http://cn-mirror.openslr.org/resources/18/data_thchs30.tgz>
+  data_thchs30.tgz 
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/18/data_thchs30.tgz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/18/data_thchs30.tgz>)
 
-test-noise.tgz 
-<http://cn-mirror.openslr.org/resources/18/test-noise.tgz>
+  test-noise.tgz 
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/18/test-noise.tgz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/18/test-noise.tgz>)
 
-resource.tgz 
-<http://cn-mirror.openslr.org/resources/18/resource.tgz>
+  resource.tgz 
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/18/resource.tgz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/18/resource.tgz>)
 
-* Free ST Chinese Mandarin Corpus
+* **Free ST Chinese Mandarin Corpus** 
 
-ST-CMDS-20170001_1-OS.tar.gz 
-<http://cn-mirror.openslr.org/resources/38/ST-CMDS-20170001_1-OS.tar.gz>
+  ST-CMDS-20170001_1-OS.tar.gz 
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/38/ST-CMDS-20170001_1-OS.tar.gz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/38/ST-CMDS-20170001_1-OS.tar.gz>)
+
+* **AIShell 开源版数据集** (本项目暂未使用，之后会加入)
+
+  data_aishell.tgz
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/33/data_aishell.tgz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/33/data_aishell.tgz>)
+
+* **Primewords Chinese Corpus Set 1** (本项目暂未使用，之后会加入)
+
+  primewords_md_2018_set1.tar.gz
+[OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/47/primewords_md_2018_set1.tar.gz>)
+[OpenSLR国外镜像](<http://www.openslr.org/resources/47/primewords_md_2018_set1.tar.gz>)
 
 特别鸣谢！感谢前辈们的公开语音数据集
+
+如果提供的数据集链接无法打开和下载，请点击该链接 [OpenSLR](http://www.openslr.org)
 
 .
 
