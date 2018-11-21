@@ -44,6 +44,9 @@
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/12)
     [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/15)
 
+    另外，如果是`OSError: Unable to create file (unable to open file: name = 'model_speech/m251/speech_model251_e_0_step_500.model', errno = 2, error message = 'No such file or directory', flags = 13, o_flags = 242)`这类的错误，在训练模型(如m251模型)的时候，需要在model_speech/目录下使用mkdir创建一个名为m251的目录，然后就好了。
+    [参考issue](https://github.com/nl8590687/ASRT_SpeechRecognition/issues/59)
+
 * **一运行就提示cannot import module xxx / ModuleNotFoundError: No module named xxx**
 
     请检查python依赖库是否全部安装成功，如果存在没有安装成功的库，请手动安装。
