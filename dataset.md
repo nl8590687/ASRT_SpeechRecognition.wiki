@@ -19,13 +19,13 @@
 [OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/38/ST-CMDS-20170001_1-OS.tar.gz>)
 [OpenSLR国外镜像](<http://www.openslr.org/resources/38/ST-CMDS-20170001_1-OS.tar.gz>)
 
-* **AIShell 开源版数据集** (本项目暂未使用，之后会加入)
+* **AIShell 开源版数据集** 
 
   data_aishell.tgz
 [OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/33/data_aishell.tgz>)
 [OpenSLR国外镜像](<http://www.openslr.org/resources/33/data_aishell.tgz>)
 
-* **Primewords Chinese Corpus Set 1** (本项目暂未使用，之后会加入)
+* **Primewords Chinese Corpus Set 1** 
 
   primewords_md_2018_set1.tar.gz
 [OpenSLR国内镜像](<http://cn-mirror.openslr.org/resources/47/primewords_md_2018_set1.tar.gz>)
