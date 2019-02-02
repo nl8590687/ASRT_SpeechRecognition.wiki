@@ -1,0 +1,6 @@
+site_name: ASRT语音识别系统 中文文档
+r"pages":
+- ['index.md','主页']
+- ['acknowledgement.md','致谢']
+theme: readthedocs
+site_author: ailemon.me
