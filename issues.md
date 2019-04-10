@@ -133,6 +133,9 @@
     ```
     ffmpeg -i input.wav -ac 1 -ar 16000 output.wav
     ```
+    ```
+    sox -r 44200 input.wav -r 16000 output.wav
+    ```
     感谢网友们提供的帮助。
 
 * **为什么代码种删掉了LSTM层，这是出于什么考虑**
