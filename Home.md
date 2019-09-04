@@ -6,11 +6,15 @@ ASRT的原理请查看本文：[ASRT：一个中文语音识别系统](https://b
 
 关于经常被问到的统计语言模型原理的问题，请看：[无需中文分词算法的简单词频统计](https://blog.ailemon.me/2017/02/20/simple-words-frequency-statistic-without-segmentation-algorithm/)
 
+[统计语言模型：从中文拼音到文本](https://blog.ailemon.me/2017/04/27/statistical-language-model-chinese-pinyin-to-words/)
+
 如果程序运行期间或使用中有什么问题，可以及时在issue中提出来，我将尽快做出答复。
 
 本项目作者的技术交流QQ群：**867888133**
 
-如果您在使用本ASRT项目期间有什么问题，或者对于人工智能、机器学习感兴趣的同学，都欢迎加入
+微信公众号：**AI柠檬博客** (ailemon_me)
+
+如果您在使用本ASRT项目期间有什么问题，或者对于人工智能、机器学习感兴趣的同学，都欢迎加入群里讨论。
 
 ## 目录
 * [介绍](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/intro)
