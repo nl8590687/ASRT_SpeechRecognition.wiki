@@ -18,6 +18,7 @@ ASRT的原理请查看本文：[ASRT：一个中文语音识别系统](https://b
 
 ## 目录
 * [介绍](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/intro)
+* [程序依赖环境](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/Dependent-Environment)
 * [数据集和数据格式](https://github.com/nl8590687/ASRT_SpeechRecognition/wiki/dataset) 
 
     主要说明了使用的是哪种数据集来训练的，以及语音数据的文件格式和对应标签的格式要求
