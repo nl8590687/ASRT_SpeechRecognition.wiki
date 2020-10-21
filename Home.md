@@ -4,7 +4,7 @@ Welcome to the ASRT_SpeechRecognition wiki!
 
 ASRT的原理请查看本文：[ASRT：一个中文语音识别系统](https://blog.ailemon.me/2018/08/29/asrt-a-chinese-speech-recognition-system/)
 
-关于经常被问到的统计语言模型原理的问题，请看：[无需中文分词算法的简单词频统计](https://blog.ailemon.me/2017/02/20/simple-words-frequency-statistic-without-segmentation-algorithm/)
+关于经常被问到的统计语言模型原理的问题，请看：[统计N元语言模型生成算法：简单中文词频统计](https://blog.ailemon.me/2017/02/20/simple-words-frequency-statistic-without-segmentation-algorithm/)
 
 [统计语言模型：从中文拼音到文本](https://blog.ailemon.me/2017/04/27/statistical-language-model-chinese-pinyin-to-words/)
 
