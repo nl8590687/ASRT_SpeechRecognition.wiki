@@ -2,7 +2,7 @@
 Welcome to the ASRT_SpeechRecognition wiki!
 欢迎来到自动语音识别工具Wiki页面！
 
-**注：本页面已经不再持续更新，最新版本wiki文档页面请访问[ASRT项目官方文档](https://asrt.ailemon.net/docs/)**
+**注：本页面已经不再持续更新，最新版本wiki文档页面请访问[ASRT项目官方文档](https://wiki.ailemon.net/docs/asrt-doc)**
 
 -----
 
